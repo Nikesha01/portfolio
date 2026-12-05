@@ -427,3 +427,92 @@ body {
     background: #B44B50;
     transform: translateY(-3px);
 }
+
+.contact {
+    min-height: 80vh;
+    padding: 80px 10%;
+}
+
+.contact-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    margin-top: 50px;
+}
+
+.contact-info,
+.contact-form {
+    padding: 30px;
+    background: rgba(177, 83, 78, 0.08);
+    border: 1px solid rgba(177, 83, 78, 0.4);
+    border-radius: 20px;
+}
+
+.contact-info h3,
+.contact-form h3 {
+    color: #FFFFFF;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.contact-info p {
+    color: #BDB5B3;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: #BDB5B3;
+    margin: 20px 0;
+}
+
+.contact-item i {
+    color: #B1534E;
+    font-size: 22px;
+}
+
+.contact-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 13px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(177, 83, 78, 0.4);
+    border-radius: 8px;
+    color: #FFFFFF;
+    outline: none;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: #B1534E;
+    box-shadow: 0 0 5px rgba(177, 83, 78, 0.3);
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+    color: #BDB5B3;
+}
+
+.contact-form button {
+    padding: 12px;
+    background: #B1534E;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.contact-form button:hover {
+    background: #B44B50;
+    transform: translateY(-3px);
+}
