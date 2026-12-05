@@ -692,3 +692,10 @@ body {
     font-size: 13px;
     margin-top: 25px;
 }
+
+.success-message {
+    color: #4CAF50;
+    font-size: 14px;
+    margin-top: 15px;
+    text-align: center;
+}
