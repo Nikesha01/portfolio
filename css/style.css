@@ -516,3 +516,135 @@ body {
     background: #B44B50;
     transform: translateY(-3px);
 }
+
+@media (max-width: 768px) {
+
+    .nav-bar {
+        width: 95%;
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .nav-link {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+        padding: 0;
+        margin: 0;
+    }
+
+    .nav-link li {
+        list-style: none;
+    }
+
+    .nav-link a {
+        font-size: 13px;
+    }
+
+        .home {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 50px 5%;
+        gap: 30px;
+    }
+
+    .home-content {
+        width: 100%;
+    }
+
+    .home-content h1 {
+        font-size: 32px;
+    }
+
+    .home-content h2 {
+        font-size: 18px;
+    }
+
+    .home-content p {
+        font-size: 14px;
+    }
+
+    .home-image img {
+        width: 250px;
+        height: 250px;
+    }
+
+    .home-buttons,
+    .social-icons {
+        justify-content: center;
+    }
+
+        .about {
+        padding: 60px 5%;
+    }
+
+    .about-container {
+        flex-direction: column;
+        gap: 30px;
+        margin-top: 30px;
+    }
+
+    .about-content {
+        width: 100%;
+        text-align: center;
+    }
+
+    .about-cards {
+        width: 100%;
+        grid-template-columns: 1fr;
+    }
+
+    .section-title h2 {
+        font-size: 32px;
+    }
+
+    .section-title p {
+        font-size: 15px;
+    }
+
+        .skills {
+        padding: 60px 5%;
+    }
+
+    .skills-container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        margin-top: 30px;
+    }
+
+    .skills-box {
+        padding: 25px;
+    }
+
+        .projects {
+        padding: 60px 5%;
+    }
+
+    .projects-container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        margin-top: 30px;
+    }
+
+    .project-card {
+        padding: 25px;
+    }
+
+        .contact {
+        padding: 60px 5%;
+    }
+
+    .contact-container {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        margin-top: 30px;
+    }
+
+    .contact-info,
+    .contact-form {
+        padding: 25px;
+    }
+
+}
